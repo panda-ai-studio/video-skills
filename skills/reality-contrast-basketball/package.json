@@ -1,0 +1,24 @@
+{
+  "name": "reality-contrast-basketball",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Skill for rendering the 'Imagine vs Reality' basketball contrast vertical video and 3:4 cover using Remotion.",
+  "scripts": {
+    "render": "tsx scripts/render.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.290",
+    "@remotion/renderer": "^4.0.290",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

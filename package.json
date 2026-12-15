@@ -1,0 +1,25 @@
+{
+  "name": "@panda-ai-studio/video-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open-source viral video template skills built on Remotion for AI agents (WorkBuddy, Claude Code, Cursor, Trae, etc.).",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "render:reality-contrast-basketball": "tsx skills/reality-contrast-basketball/scripts/render.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.290",
+    "@remotion/renderer": "^4.0.290",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
