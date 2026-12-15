@@ -2,6 +2,10 @@
 
 > 把爆款短视频模板开源成标准 AI Skill —— 直接把仓库丢给 **WorkBuddy**（或 CodeBuddy、OpenClaw、Trae、Cursor、Claude Code 等本地 Agent），回答 **2 个问题** 就能直接复刻同等品质的成片、3:4 高清封面与三平台发布文案。
 
+<p align="center">
+  <img src="assets/reality-contrast-basketball-preview.png" alt="想象中 vs 现实里 · 投篮对比动画效果预览" width="380" />
+</p>
+
 ---
 
 ## 一、架构说明：底层引擎 + 模板技能层
